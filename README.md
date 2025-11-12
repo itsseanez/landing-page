@@ -1,2 +1,2 @@
-# LandingPage
+# landing-page
 A static landing page.

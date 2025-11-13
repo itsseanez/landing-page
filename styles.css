@@ -7,14 +7,13 @@
     padding-left: 15vw;
 }
 
-body {
-    margin: 0;
+.border-radius {
+    border-radius: 5px;
 }
 
 button {
     background-color: #3882f6;
     color: #f9faf8;
-    border-radius: 5px;
     padding-top: 1vh;
     padding-bottom: 1vh;
     padding-right: 3vh;
@@ -25,9 +24,20 @@ button {
     background-color: #1F2937;
 }
 
+.dark-text-color {
+    color: #1F2937;
+}
+
 .flex-center {
     display: flex;
     justify-content: center;
+}
+
+.flex-column {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
 #header div  {
@@ -48,4 +58,12 @@ button {
 .hero-secondary-text {
     font-size: 18px;
     color: #e5e7eb;
+}
+
+.image-border {
+    border: 2px solid #3882f6;
+}
+
+.no-margin {
+    margin: 0;
 }

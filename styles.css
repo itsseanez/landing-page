@@ -2,15 +2,30 @@
     font-family: 'Roboto', sans-serif;
 }
 
+.align-padding {
+    padding-right: 15vw;
+    padding-left: 15vw;
+}
+
 body {
     margin: 0;
+}
+
+button {
+    background-color: #3882f6;
+    color: #f9faf8;
+    border-radius: 5px;
+    padding-top: 1vh;
+    padding-bottom: 1vh;
+    padding-right: 3vh;
+    padding-left: 3vh;
 }
 
 .dark-background-color {
     background-color: #1F2937;
 }
 
-#header {
+.flex-center {
     display: flex;
     justify-content: center;
 }
@@ -18,14 +33,12 @@ body {
 #header div  {
     flex: 1;
     display: flex;
-    padding-right: 10vw;
     align-items: center;
     justify-content: space-between;
 }
 
 #header h3  {
     flex: 1;
-    padding-left: 10vw;
 }
 
 .hero-text-color {

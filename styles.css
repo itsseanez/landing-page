@@ -7,17 +7,18 @@
     padding-left: 15vw;
 }
 
+.blue-background {
+    background-color: #3882f6;
+}
+
 .border-radius {
     border-radius: 5px;
 }
 
 button {
-    background-color: #3882f6;
     color: #f9faf8;
-    padding-top: 1vh;
-    padding-bottom: 1vh;
-    padding-right: 3vh;
-    padding-left: 3vh;
+    height: 30px;
+    width: 90px;
 }
 
 .dark-background-color {
@@ -36,8 +37,6 @@ button {
 .flex-column {
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    align-items: center;
 }
 
 #header div  {
@@ -67,3 +66,5 @@ button {
 .no-margin {
     margin: 0;
 }
+
+
